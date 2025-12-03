@@ -1,0 +1,13 @@
+# Core Python packages
+datetime
+
+# Base de datos y ORM
+SQLAlchemy==2.0.25
+PyMySQL==1.1.0
+
+# UI y gráficos
+PyQt6==6.7.0
+pyqtgraph==0.13.7
+
+# Utilidades
+dataclasses; python_version < "3.7"
