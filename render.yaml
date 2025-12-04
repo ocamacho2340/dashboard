@@ -1,3 +1,10 @@
-git add render.yaml
-git commit -m "Agregar configuración de Render"
-git push
+services:
+  - type: web
+    name: dashboard-project
+    env: python
+    plan: free
+    buildCommand: "pip install -r requirements.txt"
+    startCommand: "python dashboard_dash.py"
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12

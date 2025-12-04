@@ -125,5 +125,8 @@ app.layout.children.extend([
     html.P(", ".join(f"{x['usuario_nombre']} ({x.get('rol_nombre','--')}): {x['cnt']}" for x in ds.operaciones_por_usuario()))
 ])
 
+import os
+
 if __name__ == "__main__":
-    app.run(debug=True)
+    port = int(os.environ.get("PORT", 8050))  # Render asigna PORT
+    app.run(host="0.0.0.0", port=port, debug=True)
